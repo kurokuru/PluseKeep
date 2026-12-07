@@ -33,7 +33,7 @@ jobs:
       - name: Package candidate
         run: >-
           Compress-Archive
-          -LiteralPath "target/$env:RUST_TARGET/release/plus-keep.exe", "README.md", "THIRD_PARTY_LICENSES.txt"
+          -LiteralPath "target/$env:RUST_TARGET/release/plus-keep.exe", "README.md", "THIRD_PARTY_LICENSES.txt", "docs"
           -DestinationPath "PlusKeep-windows-x64.zip"
 
       - name: Upload candidate
