@@ -3,7 +3,6 @@
 **日本語** | [English](docs/lang/README.en.md) | [简体中文](docs/lang/README.zh-hans.md) | [繁體中文](docs/lang/README.zh-hant.md) | [한국어](docs/lang/README.ko.md)
 
 Bluetooth LE 心拍計の心拍数を VRChat へ OSC 送信する Windows 向けアプリです。  
-Plus Keep は、心拍計をリアルタイムに表示し、VRChatへ OSC 送信します。  
 通信が一時的に途切れても、直近の実測履歴から自然な変動を保ったまま心拍数を補完して送信を続けられます。
 
 <p align="center">
