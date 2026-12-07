@@ -1,0 +1,5 @@
+/.build/
+/target/
+/settings.json
+/settings.*.tmp
+/mockup/

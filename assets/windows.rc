@@ -1,0 +1,28 @@
+#define STRINGIFY_VALUE(value) #value
+#define STRINGIFY(value) STRINGIFY_VALUE(value)
+
+1 ICON "assets/plus-keep.ico"
+
+1 VERSIONINFO
+FILEVERSION APP_VERSION
+PRODUCTVERSION APP_VERSION
+FILEOS 0x00040004
+FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Plus Keep"
+            VALUE "FileVersion", STRINGIFY(APP_VERSION_TEXT)
+            VALUE "InternalName", "plus-keep"
+            VALUE "OriginalFilename", "plus-keep.exe"
+            VALUE "ProductName", "Plus Keep"
+            VALUE "ProductVersion", STRINGIFY(APP_VERSION_TEXT)
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
