@@ -3,7 +3,6 @@
 [日本語](../../README.md) | **English** | [简体中文](README.zh-hans.md) | [繁體中文](README.zh-hant.md) | [한국어](README.ko.md)
 
 A Windows application that sends heart rate readings from a Bluetooth LE heart rate monitor to VRChat over OSC.  
-Plus Keep displays your heart rate in real time and sends it to VRChat via OSC.  
 Even if the connection drops temporarily, it continues sending natural-looking estimated heart rate values based on your recent live readings.
 
 <p align="center">

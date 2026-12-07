@@ -3,7 +3,6 @@
 [日本語](../../README.md) | [English](README.en.md) | **简体中文** | [繁體中文](README.zh-hant.md) | [한국어](README.ko.md)
 
 这是一款面向 Windows 的应用，可通过 OSC 将 Bluetooth LE 心率监测器的心率发送至 VRChat。  
-Plus Keep 会实时显示心率监测器的数据，并通过 OSC 发送到 VRChat。  
 即使通信暂时中断，也能根据近期的实测历史保持自然波动，继续估算并发送心率。
 
 <p align="center">

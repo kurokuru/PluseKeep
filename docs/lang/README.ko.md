@@ -3,7 +3,6 @@
 [日本語](../../README.md) | [English](README.en.md) | [简体中文](README.zh-hans.md) | [繁體中文](README.zh-hant.md) | **한국어**
 
 Bluetooth LE 심박계의 심박수를 VRChat으로 OSC 전송하는 Windows용 앱입니다.  
-Plus Keep은 심박수를 실시간으로 표시하고 VRChat으로 OSC 전송합니다.  
 통신이 일시적으로 끊겨도 최근 실측 기록을 바탕으로 자연스러운 변동을 유지하며 심박수를 추정해 계속 전송할 수 있습니다.
 
 <p align="center">
